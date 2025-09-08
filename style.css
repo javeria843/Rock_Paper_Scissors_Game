@@ -1,0 +1,66 @@
+/* Background with gradient */
+body {
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #89f7fe, #66a6ff);
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+}
+
+/* Heading */
+h1 {
+    margin-top: 20px;
+    color: #fff;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+/* Choices (Rock, Paper, Scissors) */
+.choices {
+    display: inline-block;
+    margin: 20px;
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    border-radius: 15px;
+    padding: 10px;
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.choices img {
+    width: 120px;
+    height: 120px;
+    border-radius: 12px;
+}
+
+.choices:hover {
+    transform: scale(1.1);
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Scoreboard */
+.score_board {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #fff;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+}
+
+.score p {
+    margin: 5px;
+}
+
+/* Message Box */
+.msg {
+    margin-top: 20px;
+    font-size: 22px;
+    font-weight: bold;
+    color: #fff;
+    padding: 10px 20px;
+    display: inline-block;
+    border-radius: 10px;
+    background: rgba(0,0,0,0.3);
+}
